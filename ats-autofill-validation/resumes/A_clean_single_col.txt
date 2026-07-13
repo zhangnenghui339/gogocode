@@ -1,0 +1,25 @@
+Alex Rivera
+San Francisco, CA 94105 | (415) 555-0198 | alex.rivera.test@example.com
+LinkedIn: https://www.linkedin.com/in/alexriveratest | GitHub: https://github.com/alexriveratest
+
+SUMMARY
+Software engineer with 6 years of experience building backend services and developer tooling.
+
+EXPERIENCE
+Senior Software Engineer — Northwind Labs
+San Francisco, CA | Jan 2021 – Present
+- Designed event-driven billing pipeline processing 2M events/day
+- Led migration from monolith to Go microservices; cut p99 latency 40%
+
+Software Engineer — Contoso Systems
+Seattle, WA | Jun 2018 – Dec 2020
+- Built REST APIs in Python/Django serving 500k MAU
+- Introduced CI/CD with GitHub Actions reducing release time from 2 days to 20 minutes
+
+EDUCATION
+B.S. Computer Science — University of Washington
+Seattle, WA | 2014 – 2018
+GPA: 3.7
+
+SKILLS
+Python, Go, PostgreSQL, AWS, Docker, Kubernetes

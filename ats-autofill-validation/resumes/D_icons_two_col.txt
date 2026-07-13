@@ -1,0 +1,9 @@
+★ Alex Rivera ★
+📍 San Francisco  📞 415.555.0198  ✉ alex.rivera.test@example.com
+🔗 linkedin.com/in/alexriveratest  🐙 github.com/alexriveratest
+
+║ EXPERIENCE                          ║ EDUCATION
+║ Senior SWE @ Northwind Labs         ║ UW — B.S. CS
+║ 2021–Now · SF                       ║ 2014–2018
+║ SWE @ Contoso Systems               ║ GPA 3.7
+║ 2018–2020 · Seattle                 ║
