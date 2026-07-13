@@ -67,7 +67,7 @@ def post_parse(account_id: str, resume_path: Path) -> tuple[int, str]:
     try:
         with urllib.request.urlopen(req, timeout=120) as resp:
             return resp.status, resp.read().decode("utf-8", "ignore")
-    except urllib.error.HTTPError as e:  # type: ignore[attr-defined]
+    except urllib.error.HTTPError as e:
         return e.code, e.read().decode("utf-8", "ignore")
 
 
@@ -109,7 +109,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    # urllib.error is used above
-    import urllib.error
-
     raise SystemExit(main())
