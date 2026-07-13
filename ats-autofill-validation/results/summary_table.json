@@ -1,0 +1,203 @@
+[
+  {
+    "file": "palantir_A_clean_single_col.pdf.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "4155550198",
+    "position": "Northwind Labs",
+    "location_name": "San Francisco, CA, USA",
+    "city": "San Francisco",
+    "region": "CA",
+    "postal": "94105",
+    "n_links": 2,
+    "link_domains": [
+      "linkedin.com",
+      "github.com"
+    ],
+    "github_url": "https://github.com/alexrive"
+  },
+  {
+    "file": "palantir_A_clean_single_col.txt.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "4155550198",
+    "position": "Northwind Labs",
+    "location_name": "San Francisco, CA, USA",
+    "city": "San Francisco",
+    "region": "CA",
+    "postal": "94105",
+    "n_links": 2,
+    "link_domains": [
+      "linkedin.com",
+      "github.com"
+    ],
+    "github_url": "https://github.com/alexriveratest"
+  },
+  {
+    "file": "palantir_B_dense_pipe_layout.pdf.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "4155550198",
+    "position": "Northwind Labs",
+    "location_name": "San Francisco, CA, USA",
+    "city": "San Francisco",
+    "region": "CA",
+    "postal": "94105",
+    "n_links": 1,
+    "link_domains": [
+      "linkedin.com"
+    ],
+    "github_url": null
+  },
+  {
+    "file": "palantir_B_dense_pipe_layout.txt.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "4155550198",
+    "position": "Northwind Labs",
+    "location_name": "San Francisco, CA, USA",
+    "city": "San Francisco",
+    "region": "CA",
+    "postal": "94105",
+    "n_links": 2,
+    "link_domains": [
+      "linkedin.com",
+      "github.com"
+    ],
+    "github_url": "http://github.com/alexriveratest"
+  },
+  {
+    "file": "palantir_C_education_first.pdf.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "+14155550198",
+    "position": "Northwind Labs",
+    "location_name": "Bay Area",
+    "city": "Bay Area",
+    "region": null,
+    "postal": null,
+    "n_links": 1,
+    "link_domains": [
+      "linkedin.com"
+    ],
+    "github_url": null
+  },
+  {
+    "file": "palantir_C_education_first.txt.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "+14155550198",
+    "position": "Northwind Labs",
+    "location_name": "Bay Area",
+    "city": "Bay Area",
+    "region": null,
+    "postal": null,
+    "n_links": 1,
+    "link_domains": [
+      "linkedin.com"
+    ],
+    "github_url": null
+  },
+  {
+    "file": "palantir_D_icons_two_col.pdf.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "4155550198",
+    "position": "Contoso Systems",
+    "location_name": "San Francisco, CA, USA",
+    "city": "San Francisco",
+    "region": "CA",
+    "postal": null,
+    "n_links": 2,
+    "link_domains": [
+      "linkedin.com",
+      "github.com"
+    ],
+    "github_url": "http://github.com/alexriveratest"
+  },
+  {
+    "file": "palantir_D_icons_two_col.txt.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "4155550198",
+    "position": "",
+    "location_name": "San Francisco, CA, USA",
+    "city": "San Francisco",
+    "region": "CA",
+    "postal": null,
+    "n_links": 2,
+    "link_domains": [
+      "linkedin.com",
+      "github.com"
+    ],
+    "github_url": "http://github.com/alexriveratest"
+  },
+  {
+    "file": "spotify_A_clean_single_col.pdf.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "4155550198",
+    "position": "Northwind Labs",
+    "location_name": "San Francisco, CA, USA",
+    "city": "San Francisco",
+    "region": "CA",
+    "postal": "94105",
+    "n_links": 2,
+    "link_domains": [
+      "linkedin.com",
+      "github.com"
+    ],
+    "github_url": "https://github.com/alexrive"
+  },
+  {
+    "file": "spotify_A_clean_single_col.txt.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "4155550198",
+    "position": "Northwind Labs",
+    "location_name": "San Francisco, CA, USA",
+    "city": "San Francisco",
+    "region": "CA",
+    "postal": "94105",
+    "n_links": 2,
+    "link_domains": [
+      "linkedin.com",
+      "github.com"
+    ],
+    "github_url": "https://github.com/alexriveratest"
+  },
+  {
+    "file": "spotify_D_icons_two_col.pdf.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "4155550198",
+    "position": "Contoso Systems",
+    "location_name": "San Francisco, CA, USA",
+    "city": "San Francisco",
+    "region": "CA",
+    "postal": null,
+    "n_links": 2,
+    "link_domains": [
+      "linkedin.com",
+      "github.com"
+    ],
+    "github_url": "http://github.com/alexriveratest"
+  },
+  {
+    "file": "spotify_D_icons_two_col.txt.json",
+    "name": "Alex Rivera",
+    "email": "alex.rivera.test@example.com",
+    "phone": "4155550198",
+    "position": "",
+    "location_name": "San Francisco, CA, USA",
+    "city": "San Francisco",
+    "region": "CA",
+    "postal": null,
+    "n_links": 2,
+    "link_domains": [
+      "linkedin.com",
+      "github.com"
+    ],
+    "github_url": "http://github.com/alexriveratest"
+  }
+]

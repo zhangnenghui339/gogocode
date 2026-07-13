@@ -1,0 +1,28 @@
+{
+  "url": "https://job-boards.greenhouse.io/discord/jobs/8433948002",
+  "before": {
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "phone": ""
+  },
+  "after": {
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "phone": ""
+  },
+  "changed": false,
+  "quick_apply_signals": [],
+  "school_after": "",
+  "relevant_network": [
+    {
+      "m": "GET",
+      "u": "https://boards.greenhouse.io/uncacheable_attributes/presigned_fields?fields%5B%5D=resume&fields%5B%5D=cover_letter"
+    },
+    {
+      "m": "POST",
+      "u": "https://grnhse-prod-jben-us-east-1.s3.amazonaws.com/"
+    }
+  ]
+}

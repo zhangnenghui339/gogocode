@@ -1,0 +1,18 @@
+ALEX RIVERA                                          San Francisco, CA 94105
+Software Engineer                                    (415) 555-0198
+                                                     alex.rivera.test@example.com
+LinkedIn | GitHub                                    linkedin.com/in/alexriveratest | github.com/alexriveratest
+
+WORK EXPERIENCE
+Northwind Labs | Senior Software Engineer | San Francisco, CA | 01/2021-Present
+• Designed event-driven billing pipeline processing 2M events/day
+• Led migration from monolith to Go microservices; cut p99 latency 40%
+
+Contoso Systems | Software Engineer | Seattle, WA | 06/2018-12/2020
+• Built REST APIs in Python/Django serving 500k MAU
+• Introduced CI/CD with GitHub Actions reducing release time from 2 days to 20 minutes
+
+EDUCATION
+University of Washington | B.S. Computer Science | Seattle, WA | 2014-2018 | GPA 3.7
+
+SKILLS: Python · Go · PostgreSQL · AWS · Docker · Kubernetes
